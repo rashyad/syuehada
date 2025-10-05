@@ -1,2 +1,2 @@
 # syuhada
-some sort of database, i dont know yet, im kinda depressed when i created this repository
+some sort of a project. not sure what kind yet.
